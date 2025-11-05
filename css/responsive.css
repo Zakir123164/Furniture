@@ -1,0 +1,421 @@
+ :root{
+     --primaryColor:#333333;
+    --brandColor:#054C73;
+    --montserrat: "Montserrat", sans-serif;
+}
+/*------------------------------------- respnsive for extra small device part start ------------------------------------------*/
+ @media (min-width: 0) and (max-width: 575.98px) { 
+
+/*------------------------------------- nav bar part start ------------------------------------------*/
+    .main_nav ul{
+      align-items: center;
+     gap: 33px;
+     background-color: var(--brandColor);
+     border-radius: 12px;
+     margin-top: 10px;
+     padding: 10px;
+}
+   .main_nav ul li a{
+    color: #ffffff !important;
+   }
+  .main_nav img {
+	width: 140px;
+    margin-bottom: 10px;
+}
+   .navbar-toggler {
+	padding: 10px;
+    color: #054C73;
+    box-shadow:#054C73 0px 1px 2px, #054C73 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+}   
+#banner {
+	
+	height: 253px;
+    padding-top: 17px;
+}
+.banner_main-card {
+	width: 100%;
+	border-radius: 10px;
+	height: 220px;
+}
+/*------------------------------------- nav bar part end  ------------------------------------------*/
+
+/*------------------------------------- banner  part start ------------------------------------------*/
+
+
+.banner_main-card h2 {
+	font-size: 13px;
+}
+.banner_main-card h1 {
+	width: 138px;
+	font-size: 15px;
+}
+.banner_main-card p {
+	font-size: 10px;
+    margin-bottom: 24px;
+    margin-top: 10px;
+}
+.banner_main-card a {
+	width: 120px;
+	height: 34px;
+	border-radius: 5px;
+	font-size: 11px;
+} 
+/*------------------------------------- banner     part end      ------------------------------------------*/
+
+
+
+/*------------------------------------- service part start ------------------------------------------*/
+
+#services {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	margin-bottom: 11px;
+} 
+.singel_service .service_image1 {
+	width: 40px;
+}
+.singel_service .service_text h2 {
+	font-size: 15px;
+	
+}
+.singel_service .service_text p {
+	font-size: 12px;
+}
+.singel_service .service_image2 {
+	width: 40px;
+}
+.singel_service .service_image3 {
+	width: 36px;
+	height: 43px;
+}
+.common_head h2 {
+	font-size: 20px;
+}
+.common_head p {
+	font-size: 14px;
+	margin-top: 5px;
+	margin-bottom: 7px;
+}
+/*------------------------------------- service  part end     ------------------------------------------*/
+
+/*------------------------------------------- collection part start  -------------------------------*/
+.collection_single_image {
+	margin-top: 10px;
+	
+}
+/*------------------------------------------- collection part end  -------------------------------*/
+
+/*------------------------------------------- Beaytify part start  -------------------------------*/
+
+#Beautify {
+	padding-top: 5px;
+	padding-bottom: 12px;
+	margin-top: 10px;
+}
+#Beautify .beautify_text {
+	margin-top: 45px;
+}
+#Beautify .beautify_text h2 {
+	font-size: 26px;
+}
+#Beautify .beautify_text p {
+	width: 100%;
+	font-size: 14px;
+	line-height: 21px;
+	margin-top: 14px;
+	margin-bottom: 14px;
+}
+ /* --------------   animated btn start   ----------------------------------- */
+.animated-button {
+
+  padding: 8px 16px;
+  border: 2px solid;
+  border-color: transparent;
+  font-size: 10px;
+  border-radius:20px;
+  margin-bottom: 10px;
+}
+
+.animated-button .arr-1 {
+  right:2px;
+}
+.animated-button .arr-2 {
+  left: -50%;
+}
+
+
+.animated-button:hover .arr-1 {
+  right: -50%;
+}
+.animated-button:hover .arr-2 {
+  left:2px;
+}
+.animated-button:hover .text {
+  transform: translateX(8px);
+}
+/*------------------------  animated btn end --------------------------------*/
+/*------------------------------------------- Beautify part end    -------------------------------*/
+
+/*------------------------------------------- Range part start  -------------------------------*/
+
+#range {
+	margin-top: 26px;
+}
+#range .common_head p {
+	margin-top: 10px;
+    font-size: 12px;
+}
+.range_single_card .range_text h2 {
+	font-size: 16px;
+	margin-top: 12px;
+}
+/*------------------------------------------- Range part end -------------------------------*/
+
+/* -------------------------------------------- work part start  ----------------------------------*/
+#works {
+	padding-top: 32px;
+	padding-bottom: 15px;
+}
+
+.common_head p {
+	font-size: 12px;
+	margin-top: 5px;
+}
+.work_single_card {
+	width: 100%;
+}
+.work_text h2 {
+	font-size: 20px;
+	margin-top: 32px;
+}
+.work_text p {
+	width: 100%;
+	font-size: 12px;
+    margin-bottom: 10px;
+}
+/* -------------------------------------------- work part end  ----------------------------------*/
+
+#mail .common_head p {
+	width: 100%;
+	line-height: 27px;
+}
+
+/* -------------------------------------------- footer part start  ----------------------------------*/
+
+#footer {
+	padding-top: 20px;
+}
+.footer_text h2 {
+	font-size: 16px;
+}
+.footer_text p {
+	width: 100%;
+	font-size: 12px;
+	line-height: 24px;
+	
+}
+.footer_text ul {
+	gap: 10px;
+	font-size: 18px;
+	margin-top: 9px;
+}
+.footer_images{
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+}}
+/* -------------------------------------------- footer part end  ----------------------------------*/
+
+
+
+/*---------------------------------  responsive for small device part start -------------------------------*/
+ :root{
+     --primaryColor:#333333;
+    --brandColor:#054C73;
+    --montserrat: "Montserrat", sans-serif;
+}
+
+ @media (min-width:576px) and (max-width:767.98px) { 
+ 
+.navbar {
+	padding-top: 18px;
+	padding-bottom: 20px;
+}
+    .main_nav ul{
+    align-items: center;
+     gap: 33px;
+     background-color: var(--brandColor);
+     border-radius: 16px;
+     margin-top: 20px;
+     padding: 20px;
+}
+  
+ .main_nav ul li a{
+    color: #ffffff !important;
+   }
+  .main_nav img {
+	width: 126px;
+    margin-bottom: 10px;
+}
+   .navbar-toggler {
+	padding: 10px;
+    color: #054C73;
+        box-shadow:#054C73 0px 1px 2px, #054C73 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+
+}   
+#banner {
+	height: 622px;
+	padding-top: 17px;
+}
+
+
+.banner_main-card {
+	width: 417px;
+	border-radius: 10px;
+	
+}
+.banner_main-card h2 {
+	font-size: 20px;
+}
+.banner_main-card h1 {
+	width: 195px;
+	font-size: 24px;
+}
+.banner_main-card p {
+    width: 100%;
+	font-size: 16px;
+    margin-bottom: 28px;
+    margin-top: 10px;
+}
+.banner_main-card a {
+	width: 132px;
+	height: 36px;
+	border-radius: 5px;
+	font-size: 13px;
+} 
+#services {
+	padding-top: 67px;
+	padding-bottom: 62px;
+	margin-bottom: 52px;
+} 
+.singel_service{
+    padding: 20px 0 20px;
+}
+.singel_service .service_image1 {
+	width: 70px;
+}
+.singel_service .service_text h2 {
+	font-size: 20px;
+	
+}
+.singel_service .service_text p {
+	font-size: 16px;
+}
+.singel_service .service_image2 {
+	width: 64px;
+}
+.singel_service .service_image3 {
+	width: 60px;
+	
+}
+.common_head h2 {
+	font-size: 24px;
+}
+.common_head p {
+	font-size: 22px;
+	margin-top: 10px;
+}
+
+.collection_single_image {
+	margin-top: 24px;
+	
+}
+
+#Beautify {
+	padding-top: 17px;
+	padding-bottom: 52px;
+	margin-top: 29px;
+}
+#Beautify .beautify_text {
+	margin-top: 45px;
+}
+#Beautify .beautify_text h2 {
+	font-size: 38px;
+}
+#Beautify .beautify_text p {
+	width: 100%;
+	font-size: 23px;
+	line-height: 39px;
+	margin-top: 14px;
+	margin-bottom: 10px;
+}
+
+.animated-button{
+    margin-bottom: 10px;
+}
+
+#range {
+	margin-top: 28px;
+}
+#range .common_head p {
+	margin-top: 10px;
+    font-size: 16px;
+}
+.range_single_card .range_text h2 {
+	font-size: 24px;
+	margin-top: 16px;
+	margin-bottom: 10px; ;
+}
+#works {
+	padding-top: 32px;
+	padding-bottom: 15px;
+}
+
+.common_head p {
+	font-size: 20px;
+	margin-top: 5px;
+}
+.work_single_card {
+	width: 100%;
+}
+.work_text h2 {
+	font-size: 24px;
+	margin-top: 32px;
+}
+.work_text p {
+	width: 100%;
+	font-size: 16px;
+    margin-bottom: 10px;
+}
+#mail .common_head p {
+	width: 100%;
+	line-height: 27px;
+}
+#footer {
+	padding-top: 20px;
+}
+.footer_text h2 {
+	font-size: 16px;
+}
+.footer_text p {
+	width: 100%;
+	font-size: 12px;
+	line-height: 24px;
+	
+}
+.footer_text ul {
+	gap: 10px;
+	font-size: 18px;
+	margin-top: 9px;
+}
+.footer_images{
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+ }
+
+ /*---------------------------------  responsive for small device part end -------------------------------*/
+
+
+ 
